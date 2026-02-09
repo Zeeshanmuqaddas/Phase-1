@@ -1,0 +1,5 @@
+{
+  "name": "Evolution of Todo: Product Architect Portal",
+  "description": "A comprehensive dashboard for orchestrating the evolution of a Todo application from a simple CLI to a distributed cloud-native system, following the Agentic Dev Stack workflow.",
+  "requestFramePermissions": []
+}
